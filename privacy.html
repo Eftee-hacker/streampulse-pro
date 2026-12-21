@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — StreamPulse Pro</title>
+  <style>
+    :root {
+      --bg: #0D0F12;
+      --card: #161A20;
+      --border: #2A313C;
+      --text: #F3F4F6;
+      --muted: #9CA3AF;
+      --blue: #3B82F6;
+      --red: #EF4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; }
+    .dot { width: 12px; height: 12px; border-radius: 999px; background: var(--red); display: inline-block; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
+    nav a:hover { color: var(--text); }
+    h1 { font-size: 28px; margin: 28px 0 6px; }
+    .updated { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 { font-size: 16px; margin-bottom: 8px; }
+    p, li { color: var(--muted); font-size: 14px; }
+    ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--blue); text-decoration: none; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="dot"></span>StreamPulse Pro</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: December 21, 2026 &bull; Developer: FT.KR (StreamPulse Pro)</p>
+
+    <div class="section">
+      <h2>1. Overview</h2>
+      <p>
+        StreamPulse Pro (package name <code>com.ftkr.streampulse</code>) is a local Android live streaming application that lets creators broadcast screen video and audio directly from their device to YouTube Live. We do not operate a backend server that collects, stores, sells, or shares your personal information.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>2. Google &amp; YouTube Data Accessed</h2>
+      <p>
+        When you voluntarily sign in using Google OAuth 2.0, StreamPulse Pro requests the <code>https://www.googleapis.com/auth/youtube.force-ssl</code> scope to perform actions strictly initiated by you:
+      </p>
+      <ul>
+        <li>Read your connected YouTube channel name to confirm which channel is linked.</li>
+        <li>List your YouTube live broadcasts and live streams to bind your stream and retrieve your RTMPS ingest address and stream key.</li>
+        <li>Create new YouTube Live broadcasts with the title, description, and privacy status you choose.</li>
+        <li>Update the title, description, and custom thumbnail of your active or most recent live broadcast.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>3. Local Storage &amp; Security</h2>
+      <p>
+        StreamPulse Pro stores your OAuth access token and RTMPS stream key <strong>locally on your device only</strong>, encrypted with Android Keystore AES-256 encryption. Your credentials, screen recordings, audio streams, and scene overlays are transmitted only directly between your device and Google/YouTube servers (over HTTPS/RTMPS) and are never sent to the developer or any third party.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>4. Google API Services User Data Policy</h2>
+      <p>
+        StreamPulse Pro's use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. We do not use Google or YouTube data for advertising, profiling, or sale to third parties.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>5. Revoking Access &amp; Deleting Data</h2>
+      <p>
+        You can disconnect your account at any time by tapping <strong>Sign Out</strong> inside StreamPulse Pro (Settings), which immediately deletes the locally saved token. You may also revoke access from your Google Account at
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>6. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or StreamPulse Pro, contact us at:
+        <a href="mailto:iftikharhussain9797@gmail.com">iftikharhussain9797@gmail.com</a>.
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 StreamPulse Pro &bull; FT.KR &bull; <a href="index.html">Back to Home</a>
+    </footer>
+  </div>
+</body>
+</html>
